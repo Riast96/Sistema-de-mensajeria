@@ -97,17 +97,10 @@ li {
     background-color: #cdc3e6;
 }
 
-.estado-contacto {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0.8rem 2rem;
-
-}
-
 .datos-contacto {
     display: flex;
     align-items: center;
+    padding: 0.8rem 2rem;
     gap: 1rem;
 }
 
@@ -140,8 +133,7 @@ li {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 1.5rem;
-    
+    gap: 1.5rem;    
 }
 
 .logo {
