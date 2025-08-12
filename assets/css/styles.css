@@ -11,6 +11,7 @@
 
 .chats {
     width: 18vw;
+    min-width: 320px;
 }
 
 ul {
@@ -22,12 +23,12 @@ ul {
     overflow-y: auto;
     scrollbar-width: none;
     padding: 0;
+    border-right: 2px solid #dcdcdc;
 }
 
 li {
     width: 100%;
-    border: 1px solid #e4e4e4;
-    border-right: 2px solid #dcdcdc;
+    border-bottom: 2px solid #e4e4e4;
     resize: none;
 }
 
@@ -140,6 +141,7 @@ li {
     justify-content: center;
     align-items: center;
     gap: 1.5rem;
+    
 }
 
 .logo {
